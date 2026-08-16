@@ -1,0 +1,18 @@
+[
+    {
+        "question": "What is your name?",
+        "answer": "I am CDSS AI."
+    },
+    {
+        "question": "Where are you located?",
+        "answer": "We are located in Dhaka."
+    },
+    {
+        "question": "What are your working hours?",
+        "answer": "We are open from 9 AM to 5 PM."
+    },
+    {
+        "question": "How can I contact you?",
+        "answer": "You can email us at support@example.com."
+    }
+]
